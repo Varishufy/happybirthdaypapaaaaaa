@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#0c0b0a">
+<title>Papa — Our Forever Hero</title>
+<meta name="description" content="A birthday tribute to Papa, with love from Ishan and Aryan.">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="party.css"><link rel="stylesheet" href="classic.css"></head>
+<body>
+<canvas class="dust" aria-hidden="true"></canvas>
+<div class="progress" aria-hidden="true"><div></div></div>
+<header class="header">
+  <a class="brand" href="#home" aria-label="Papa birthday tribute, home"><span class="brand-mark">P<span>.</span></span><span class="brand-text">FOR PAPA<small>27 DECEMBER · 2026</small></span></a>
+  <nav aria-label="Site sections"><a href="#fun">Masti</a><a href="#memories">Yaadein</a><a href="#letter">Chitthi</a></nav>
+  <button class="audio-toggle" id="audio-toggle" aria-label="Play background music" aria-pressed="false"><span class="sound-bars"><i></i><i></i><i></i><i></i></span><span class="audio-label">Gaana bajao</span></button>
+</header>
+<main>
+<section class="hero" id="home">
+<div class="bouquet left"></div><div class="bouquet right"></div>
+<div class="hero-content">
+<div class="eyebrow">✦ &nbsp; 27 December 2026 &nbsp; ✦</div>
+<h1>Happy Birthday,<br><em>Papa!</em></h1>
+<p class="hero-line">Aapne hamesha poochha, “Kya chahiye?”<br>Aaj hum poochhein, Papa?</p>
+<a id="start" class="gold-button" href="#fun">Papa, pehle thodi masti!</a>
+<p class="signed">Pyaar se, Ishan aur Aryan ♥</p></div>
+<div class="stack"><div class="backprint"><img src="assets/river.webp" alt=""></div>
+<button id="flip" aria-label="Turn the photo to see another memory"><span class="print"><img src="assets/p5.webp" alt="Pahadon mein hum chaaron"><span>Hum chaaron ♥</span></span><span class="print reverse"><img src="assets/snow.webp" alt="Together in the snow"><span>Yaad hai, Papa?</span></span></button>
+<div class="tape"></div><div class="bouquet bunch"></div><span class="hint">Photo chhoo ke palto ↻</span></div>
+</section>
+<section id="fun" class="section fun">
+<div class="eyebrow">Ghar ka roz ka scene</div>
+<h2>Papa ne <em>bulaya hai!</em></h2>
+<div class="play"><div class="scene"><div id="speaker">Papa</div><h3 id="line">“Beta, zara pechkas laana.”</h3>
+<p id="reply" aria-live="polite">Hum dono ne poora ghar chhaan maara. Papa, tasveer mein dikh rahi cheezon mein se ek ko chhoo kar batao kahan dekhein.</p>
+<div id="spots"></div><button id="advance" hidden class="gold-button">Agla scene</button></div>
+<div class="desk"><div class="lamp"></div><div class="note">Papa ki<br>cheezon ko<br>haath mat lagana!<br>— Papa</div><div class="wood"></div><div id="found"></div></div></div></section>
+<section class="section blessing" id="bless"><div class="painting" role="img" aria-label="Exam se pehle dono bete Papa ke pair chhoote hue"></div><div><div class="eyebrow">Exam waali subah</div><h2>Papa, <em>aashirwad do.</em></h2><p>Yaad hai, exam ke liye nikalne se pehle hum dono aapke pair chhoote the? Syllabus jitna bhi yaad ho, asli confidence toh aapka haath sir pe aane se milta tha.</p><button class="gold-button" id="blessBtn">Dono ko aashirwad dein</button><div id="blessed" hidden><p>“Khush raho, beta. Aaraam se paper dena.”</p><p>Aaj bhi zindagi ka koi bada imtihaan ho, sabse pehle aapki awaaz sunne ka mann karta hai.</p><a class="gold-button" href="#memories">Purani photos dekhein</a></div></div></section>
+<section class="memories section" id="memories">
+  <div class="section-heading reveal">
+    <div class="eyebrow"><span class="tiny-star">✧</span> Bachpan se aaj tak</div>
+    <h2>Hum bade ho gaye,<br><em>aapke bachche hi rahe.</em></h2>
+    <p>Har photo ke saath ek baat jo hum aapse kehna chahte hain.</p>
+  </div>
+  <div class="gallery reveal">
+    <div class="gallery-picture"><img id="gallery-image" src="assets/river.webp" alt="Family selfie by the river"><span class="gallery-corner top-left"></span><span class="gallery-corner bottom-right"></span></div>
+    <div class="gallery-panel">
+      <div class="gallery-index"><span id="count">01</span><span class="gallery-index-line"></span><span>08</span></div>
+      <h3 id="gallery-title">Bachpan ka bharosa</h3>
+      <p id="gallery-caption">Bachpan se aaj tak, aapne hamari har khwahish poori ki.</p>
+      <div class="gallery-controls"><button id="previous" aria-label="Previous memory">Pichhli</button><button id="next" aria-label="Next memory">Agli photo</button></div>
+      <a class="gold-button" href="#letter">Chitthi padhein</a><div class="thumbnail-row" aria-label="Choose a memory">
+<button data-index="0" aria-label="Yaad 1"><img src="assets/river.webp" alt=""></button><button data-index="1" aria-label="Yaad 2"><img src="assets/snow.webp" alt=""></button><button data-index="2" aria-label="Yaad 3"><img src="assets/Image1.jpeg" alt=""></button><button data-index="3" aria-label="Yaad 4"><img src="assets/Image2.jpeg" alt=""></button><button data-index="4" aria-label="Yaad 5"><img src="assets/Image3.jpeg" alt=""></button><button data-index="5" aria-label="Yaad 6"><img src="assets/Image6.jpeg" alt=""></button><button data-index="6" aria-label="Yaad 7"><img src="assets/Image4.jpeg" alt=""></button><button data-index="7" aria-label="Yaad 8"><img src="assets/Image5.jpeg" alt=""></button></div>
+    </div>
+  </div>
+</section>
+
+<section class="letter-section section" id="letter">
+  <div class="letter-ambient"></div>
+  <div class="letter-intro reveal">
+    <div class="eyebrow"><span class="tiny-star">✧</span> Sirf aapke liye</div>
+    <h2>Pehle daant,<br><em>phir chitthi.</em></h2>
+    <p>Papa, aaj phir late ho gaye… chitthi kholne ke liye pehle humein daant lagao!</p>
+    <div id="scold"><button>Ye koi time hai ghar aane ka?</button><button>Sudhar ja tu!</button></div><div id="answer" role="status"></div>
+  </div>
+  <div class="envelope-wrap reveal"><div class="painting stern" role="img" aria-label="Papa dono beton ki class lete hue"></div>
+    <button class="envelope" id="open-letter" aria-label="Birthday letter">
+      <span class="envelope-lines"></span><span class="envelope-top"></span><span class="envelope-address">Hamare hero,<br><em>Papa</em></span>
+      <span class="seal">P</span><span class="envelope-instruction">PEHLE DAANT LAGAO</span>
+    </button>
+    <p>Ishan aur Aryan ki chitthi</p>
+  </div>
+</section>
+
+<section class="finale section" id="birthday">
+  <div class="finale-image" aria-hidden="true"></div>
+  <div class="finale-content reveal">
+    <div class="eyebrow"><span class="tiny-star">✧</span> Ab aapki baari</div>
+    <h2>Aapki ek wish,<br><em>hum dono ki zimmedaari.</em></h2>
+    <p>Aaj apne liye kuch maangna, Papa. Phir humein bhi batana.</p>
+    <div class="cake"><img src="assets/cake.png" alt="Papa ka chocolate birthday cake"><div class="candle"><span class="flame" id="flame"></span><span class="wick"></span><span class="candle-stick"></span></div></div>
+    <button class="gold-button" id="wish">Wish maang ke candle bujhao <span class="button-diamond">✧</span></button>
+    <div class="wish-result" id="wish-result" aria-live="polite"></div>
+    <div class="signature">Ishan & Aryan</div>
+    <div class="footer-note">YOUR SONS, ALWAYS.</div>
+  </div>
+</section>
+<section id="album" class="section" hidden><div class="eyebrow">27 December · Hamari family</div><h2>Happy Birthday, <em>Papa!</em></h2><p>Har baar bas ek aur photo lene ke liye bolte hain na, Papa? Aaj dekho, kitni saari khushiyaan jama ho gayi hain.</p><p>Kisi bhi photo ko chhoo kar bada dekhein.</p><div id="tiles"></div><h2>We love you, <em>Papa.</em></h2><p>Agle birthday tak iss album mein aur kitni photos jod paayenge? Chalo, agli trip plan karein!</p><a class="gold-button" href="#home">Phir se dekhein</a></section></main>
+<dialog id="viewer"><div id="large"></div><button id="closePic">Band karein</button><button id="nextPic">Agli photo</button></dialog><button id="nudge" hidden></button>
+<footer><span>27 DECEMBER 2026</span><span>For the best Papa in our world. <span class="heart">♥</span></span><a href="#home">Back to top</a></footer>
+
+<dialog id="letter-dialog" class="paper-dialog"><div class="paper"><button class="close-letter" id="close-letter" aria-label="Close letter">×</button>
+<div class="paper-kicker">27 DECEMBER 2026 · WITH ALL OUR LOVE</div>
+<h2>Pyare Papa,</h2>
+<p>Bachpan mein humein lagta tha ki bas Papa se maang lo, mil jaayega. Aur sach mein, aapne hum dono ki koi khwahish adhoori nahi rehne di.</p>
+<p>Tab humein sirf woh cheez dikhti thi jo humne maangi thi. Aaj uske peeche aapki din-raat ki mehnat dikhne lagi hai. Kabhi sochte hain, hamari itni saari khwahishon ke beech aapne apne liye kya maanga hoga?</p>
+<p>Aur haan, “Ye koi time hai ghar aane ka?” sunke pehle hum ghadi dekhte the. Ab samajh aata hai ki ghar pe koi hamara intezaar kar raha tha.</p>
+<p>Aapne humein iss kaabil banaya ki aaj hum apne pairon par khade ho sakein. Hum dono mein jo bhi achha hai, woh aapko dekh ke seekha hai. Kal koi humse kahe ki “bilkul apne Papa pe gaye ho”, toh hum dono ke liye usse badi tareef nahi hogi.</p>
+<p>Aaj ek kaam karna. Jab hum aapke paas aayein, thodi der aur gale laga lena. Bade ho gaye hain, par aapke gale lag ke aaj bhi wahi bachpan waali feeling aati hai.</p>
+<p class="paper-emphasis">Happy Birthday to the best Papa in the world. We love you, Papa.</p><div class="paper-signature">Aapke dono bete,<br>Ishan & Aryan</div><button class="gold-button" id="hug">Dono ko gale lagao ♡</button></div></dialog>
+<audio id="music" src="assets/papa-meri-jaan.mp3" preload="auto" loop></audio>
+<script src="script.js"></script>
+<script src="party.js"></script><script src="classic.js"></script><script src="sound.js"></script></body></html>
